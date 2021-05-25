@@ -64,6 +64,7 @@
 | id            | integer   | not null, primary key          |
 | name          | string    | not null                       |
 | userId        | integer   | not null, foreign key          |
+| spotsId       | integer   | not null, foreign key          |
 | created_at    | datetime  | not null                       |
 | updated-at    | datetime  | not null                       |
 
@@ -74,17 +75,18 @@
 
 
 ***
-# `allSpots`
+# `spotsJoinTable`
 
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | id            | integer   | not null, primary key |
 | userId       | integer   | not null, foreign key |
+| spotId       | integer   | not null, foreign key |
 | mySpotsId  | integer   | not null, foreign key |
 | created_at    | datetime  | not null              |
 | updated-at    | datetime  | not null              |
 
-* `collectionId` references `collections` table
-* `movieId` references `movies` table
+* `mySpots` references `mySpots` table
+* `userId` references `user` table
 ***
 
