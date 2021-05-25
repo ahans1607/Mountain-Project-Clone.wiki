@@ -64,7 +64,6 @@
 | id            | integer   | not null, primary key          |
 | name          | string    | not null                       |
 | userId        | integer   | not null, foreign key          |
-| spotId        | integer    | not null, foreign key          |
 | created_at    | datetime  | not null                       |
 | updated-at    | datetime  | not null                       |
 
@@ -85,7 +84,7 @@
 | created_at    | datetime  | not null              |
 | updated-at    | datetime  | not null              |
 
-* `mySpots` references `mySpots` table
-* `userId` references `user` table
+* `mySpotsId` references `mySpots` table
+* `spotId` references `spots` table
 ***
 
