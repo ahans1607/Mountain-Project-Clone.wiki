@@ -3,7 +3,7 @@
 | column name     | data type | details                         |
 |-----------------|-----------|---------------------------------|
 | id              | integer         | not null, primary key     |
-| username        | integer         | not null, unique          |
+| username        | string         | not null, unique          |
 | firstName       | VARCHAR         | not null,                 |
 | lastName        | VARCHAR         | not null,                 |
 | email           | string          | not null, unique          |
